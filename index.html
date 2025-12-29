@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HerHealth — Menstrual Hygiene & Tracker</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Icons (Bootstrap icons CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#" id="homeLink">HerHealth</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#about" id="navAbout">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#for-men" id="navForMen">For Men</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tips" id="navTips">Hygiene Tips</a></li>
+          <li class="nav-item"><a class="nav-link" href="#when-to-see" id="navWhen">Doctor Advice</a></li>
+          <li class="nav-item ms-3">
+            <button class="btn btn-primary" id="openAuthBtn"><i class="bi bi-person-fill me-1"></i> Login / Sign up</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero py-5 text-white">
+    <div class="container">
+      <div class="row align-items-center gy-4">
+        <div class="col-md-7">
+          <h1 class="display-5 fw-bold">HerHealth — menstrual hygiene & cycle tracker</h1>
+          <p class="lead">Trusted information for everyone + a gentle, private tracker to understand cycles and symptoms.</p>
+          <div class="d-flex gap-2">
+            <button class="btn btn-light btn-lg" id="ctaSignupBtn">Create Account</button>
+            <a class="btn btn-outline-light btn-lg" href="#tips">Hygiene Tips</a>
+          </div>
+        </div>
+        <div class="col-md-5 text-center">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&q=60" alt="health" class="img-fluid rounded hero-img shadow-sm" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="container my-5" id="mainContent">
+    <!-- Enhanced info blocks to make front page more effective -->
+    <section id="about" class="mb-5">
+      <div class="d-flex justify-content-between align-items-start mb-3">
+        <h2 class="mb-0">About Menstrual Health</h2>
+        <button class="btn btn-outline-primary btn-sm" id="learnMoreBtn">Read Quick Guide</button>
+      </div>
+
+      <div class="row gy-3">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">What is a period?</h5>
+              <p class="card-text">Monthly shedding of the uterine lining. Typical cycle: 21–35 days. Symptoms vary — tracking helps spot patterns and issues early.</p>
+              <a href="#when-to-see" class="link-primary">When to seek medical help →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Why track?</h5>
+              <p class="card-text">Tracking helps estimate next periods, spot irregularities (long cycles or missed periods), and provides useful data for healthcare visits.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Data privacy</h5>
+              <p class="card-text">This demo stores data locally in your browser. For multi-device sync we can add Firebase later.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- For Men -->
+    <section id="for-men" class="mb-5">
+      <h2>For Men — How to Support</h2>
+      <div class="row gy-3">
+        <div class="col-md-8">
+          <p>Supporting someone during their period is simple:listen, provide comfort, and normalise conversations.</p>
+          <ul>
+            <li>Ask how you can help — practical support matters.</li>
+            <li>Offer a heating pad, painkillers (if appropriate), or a calm environment.</li>
+            <li>Respect privacy and avoid stigma.</li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-3 shadow-sm">
+            <strong>Tip:</strong> Learn a few simple facts to be helpful — it's appreciated more than you think.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hygiene Tips -->
+    <section id="tips" class="mb-5">
+      <h2>Hygiene Tips</h2>
+      <div class="row gy-3">
+        <div class="col-md-4">
+          <div class="card h-100 p-3">
+            <h6>Sanitary products</h6>
+            <p>Choose pads, tampons, cups, or reusable cloths that suit your body and comfort.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 p-3">
+            <h6>Cleaning & disposal</h6>
+            <p>Wash hands before/after changes; wrap disposables and dispose properly. Sterilise reusables as instructed.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 p-3">
+            <h6>Self-care</h6>
+            <p>Hydrate, rest, and use heat for cramps. Try gentle exercise if it helps.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- When to see doctor -->
+    <section id="when-to-see" class="mb-5">
+      <h2>When to See a Doctor</h2>
+      <ul>
+        <li>Periods heavier than usual (soaking a pad every hour)</li>
+        <li>Periods longer than 8 days</li>
+        <li>Missing multiple cycles (and not pregnant)</li>
+        <li>Severe or worsening pain not relieved by OTC meds</li>
+      </ul>
+    </section>
+
+    <!-- Call to tracker -->
+    <section class="mb-5">
+      <h2>Your Personal Tracker</h2>
+      <p>Want personalized predictions and a log of your cycles? Create an account and log your details privately.</p>
+      <div class="d-flex gap-2">
+        <button class="btn btn-primary" id="openSignupCta">Create Account</button>
+        <button class="btn btn-outline-secondary" id="openLoginCta">Login</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- USER PAGE (hidden by default) - acts like a separate page for signed-in user -->
+  <section id="userPage" class="container my-5" style="display:none;">
+    <div class="d-flex align-items-center justify-content-between mb-3">
+      <div>
+        <h2 id="userGreeting">Hi, User 👋</h2>
+        <p id="userQuote" class="mb-0 fst-italic text-muted">"A small self-care habit goes a long way."</p>
+      </div>
+      <div class="text-end">
+        <button class="btn btn-outline-secondary me-2" id="backToHomeBtn"><i class="bi bi-arrow-left"></i> Back</button>
+        <button class="btn btn-danger" id="signOutBtn"><i class="bi bi-box-arrow-right"></i> Sign out</button>
+      </div>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-6">
+        <div class="card p-3 shadow-sm">
+          <h5 class="mb-3">Log a period</h5>
+          <form id="userTrackerForm" class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label">Last Period Start</label>
+              <input type="date" id="u_start" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Last Period End</label>
+              <input type="date" id="u_end" class="form-control" required>
+            </div>
+
+            <div class="col-md-4">
+              <label class="form-label">Cycle Length (days)</label>
+              <input type="number" id="u_cycle" class="form-control" value="28" min="18" max="60" required>
+            </div>
+
+            <div class="col-md-4">
+              <label class="form-label">Flow</label>
+              <select id="u_flow" class="form-select">
+                <option>Light</option>
+                <option selected>Moderate</option>
+                <option>Heavy</option>
+              </select>
+            </div>
+
+            <div class="col-md-4">
+              <label class="form-label">Mood</label>
+              <select id="u_mood" class="form-select">
+                <option>Neutral</option>
+                <option>Happy</option>
+                <option>Sad</option>
+                <option selected>Irritable</option>
+              </select>
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Pain Level (0-10)</label>
+              <input type="number" id="u_pain" class="form-control" min="0" max="10" value="3">
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Notes (optional)</label>
+              <input type="text" id="u_notes" class="form-control" placeholder="meds, symptoms ...">
+            </div>
+
+            <div class="col-12">
+              <button class="btn btn-success" type="submit"><i class="bi bi-save"></i> Save & Predict</button>
+              <button class="btn btn-outline-secondary ms-2" type="button" id="viewHistoryBtn"><i class="bi bi-clock-history"></i> View History</button>
+            </div>
+          </form>
+        </div>
+
+        <div id="userAlerts" class="mt-3"></div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="card p-3 shadow-sm">
+          <h5>Predictions & Insights</h5>
+          <div id="userPrediction" class="mt-2 text-muted">No data yet. Log a period to see predictions.</div>
+
+          <hr>
+          <h6>Quick Tips</h6>
+          <ul>
+            <li>Track patterns — note cycle length and symptoms.</li>
+            <li>If cycles are consistently very long (>40 days) or irregular, consult a healthcare professional.</li>
+          </ul>
+        </div>
+
+        <div class="card p-3 shadow-sm mt-3">
+          <h6>Your History</h6>
+          <ul id="userHistoryList" class="list-group list-group-flush"></ul>
+          <div class="mt-2 text-end">
+            <button class="btn btn-sm btn-outline-danger" id="clearHistoryBtn">Clear History</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PCOS/PCOD Info modal area (or inline) -->
+    <div id="pcosInfo" class="mt-4" style="display:none;">
+      <div class="card border-warning p-3">
+        <h5 class="text-warning">Important: Irregular / very delayed cycles (possible PCOS/PCOD)</h5>
+        <p>
+          If your period delay or cycle length is more than 40 days sometimes, there could be causes such as PCOS (Polycystic Ovary Syndrome) or other hormonal imbalances.
+          This site is not a diagnosis but can share information:
+        </p>
+        <h6>What is PCOS/PCOD?</h6>
+        <p>PCOS (also called PCOD) is a hormonal disorder causing irregular periods, cysts on ovaries, acne, weight gain, or excess hair. Diagnosis requires a doctor and tests.</p>
+        <h6>Do's</h6>
+        <ul>
+          <li>See a gynecologist if cycles are irregular or delayed often.</li>
+          <li>Keep a record of cycle lengths and associated symptoms (this helps doctors).</li>
+          <li>Maintain a balanced diet, regular exercise, and manage stress.</li>
+        </ul>
+        <h6>Don'ts</h6>
+        <ul>
+          <li>Don't self-diagnose solely from an online tool.</li>
+          <li>Avoid long-term untreated irregular cycles — get evaluated.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTH MODAL -->
+  <div class="modal fade" id="authModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="authTitle">Login</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <!-- LOGIN -->
+          <form id="loginForm">
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" id="loginEmail" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Password</label>
+              <input type="password" id="loginPass" class="form-control" required>
+            </div>
+            <div class="d-grid">
+              <button class="btn btn-primary" type="submit">Login</button>
+            </div>
+            <p class="text-center mt-3 mb-0">Don't have an account? <a href="#" id="switchToSignup">Create one</a></p>
+          </form>
+
+          <!-- SIGNUP -->
+          <form id="signupForm" style="display:none;">
+            <div class="mb-3">
+              <label class="form-label">Full name</label>
+              <input type="text" id="signupName" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" id="signupEmail" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Password</label>
+              <input type="password" id="signupPass" class="form-control" required>
+            </div>
+            <div class="d-grid">
+              <button class="btn btn-success" type="submit">Create Account</button>
+            </div>
+            <p class="text-center mt-3 mb-0">Already have an account? <a href="#" id="switchToLogin">Login</a></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-light mt-auto py-4">
+    <div class="container text-center text-muted small">© HerHealth — Menstrual hygiene & awareness</div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- App Script -->
+  <script src="script.js"></script>
+</body>
+</html>
